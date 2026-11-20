@@ -254,6 +254,62 @@
         "Russia MOH Order No. 167n mandatory-mentorship outcomes report (due to government by 2026-11-01) still not found in open sources as of this report's compilation date - carry forward to next cycle",
         "Recommended next step (recurring): switch from generic topical search queries to targeted monitoring of specific named operators, vendors, and conference outputs, especially for the multi-profile back-office standardization gap"
       ]
+    },
+    {
+      "date": "2026-11-20",
+      "period_covered": "2026-11-06 to 2026-11-20, plus select older background items (back to ~2026-07) explicitly flagged as out-of-window where in-window material was thin",
+      "report_md": "reports/2026-11-20_healthcare_management_report.md",
+      "report_docx": "reports/2026-11-20_healthcare_management_report.docx",
+      "run_type": "biweekly",
+      "topics_covered": [
+        "operational_management",
+        "digital_ai_management",
+        "quality_accreditation",
+        "financial_business_models",
+        "hr_staff_management",
+        "patient_experience_marketing",
+        "clinic_network_management",
+        "global_benchmarks"
+      ],
+      "topics_thin_this_cycle": [
+        "operational_management",
+        "patient_experience_marketing"
+      ],
+      "clinic_spotlight": {
+        "clinic": "Surgery Center of Oklahoma",
+        "location": "Oklahoma City, USA",
+        "profile": "multi-specialty private ambulatory surgery center (cash-pay, price-transparency business model)",
+        "angles_covered": ["unusual_business_process (cash-pay, published all-inclusive pricing, no insurance middlemen)", "unique_pjm_and_marketing (out-of-state/employer self-funded patient acquisition driven by public price list, organic press coverage instead of paid marketing)"]
+      },
+      "practices_and_sources": [
+        { "topic": "operational_management", "practice": "MGMA Stat: median new-patient third-available-appointment wait grew from 9.5 to 13.5 days; 28% of US medical groups report longer new-patient waits YoY", "source": "MGMA Stat / Medical Economics", "date": "2026-09-15 (background, out of strict window)" },
+        { "topic": "operational_management", "practice": "Simplified 'vertical patient streaming' triage protocol cut average ED time by 11 minutes with no added beds/staff and no rise in 72-hour return visits", "source": "INFORMS / Management Science", "date": "2026-07-28 (background, out of strict window)" },
+        { "topic": "digital_ai_management", "practice": "MEDICA 2026 and MEDICA ECON FORUM by TK center hospital management digitalization and financial sustainability; ~€4B digitalization funding gap in German hospitals flagged", "source": "medica-tradefair.com / Tagesspiegel Background", "date": "2026-11-16/19" },
+        { "topic": "digital_ai_management", "practice": "Russian private-clinic industry events (Dni MedRocket, Business&IT Day: Medicine Pharma) focus on clinic digitalization and process automation", "source": "callibri.ru / expomap.ru / workspace.ru", "date": "2026-11-19/21" },
+        { "topic": "digital_ai_management", "practice": "Fragmented MIS/CRM ('system zoo') causes double-bookings in Russian private clinics; two-tier MIS+CRM architecture with auto-waitlist cited to raise front-desk throughput by 30% (13-branch network case, figures unverified)", "source": "workspace.ru", "date": "undated 2026 (unconfirmed)" },
+        { "topic": "quality_accreditation", "practice": "ACS NSQIP recognized 77 of 594 participating hospitals (~10%) as 'meritorious' for surgical outcomes", "source": "American College of Surgeons (facs.org)", "date": "2026-10-28 (digest 2026-11-03)" },
+        { "topic": "quality_accreditation", "practice": "Leapfrog Group restored full Hospital Safety Grades cycle this fall after a spring 2026 legal dispute left ~450 hospitals ungraded", "source": "Leapfrog Group / hospitalsafetygrade.org", "date": "2026-11-09" },
+        { "topic": "quality_accreditation", "practice": "Health Affairs study: hospital/insurer scale-driven administrative savings do not consistently translate into lower costs for healthcare purchasers", "source": "Health Affairs (Buxbaum & Ryan), DOI 10.1377/hlthaff.2026.00279", "date": "2026-11-02" },
+        { "topic": "financial_business_models", "practice": "Parkview Health acquires Ovation Healthcare, a shared-services provider (finance, RCM, IT, leadership consulting) for 500+ legally independent hospitals that keep their own brand/board", "source": "Parkview Health press release / Becker's Hospital Review / Fierce Healthcare", "date": "2026-11-09" },
+        { "topic": "financial_business_models", "practice": "Bon Secours Mercy Health (via HealthSpan Partners) acquires ASC chain Surgery Partners for $5.7B, with Bain Capital rolling over ~39% equity stake", "source": "STAT News / Becker's ASC Review / Fierce Healthcare", "date": "2026-10-26" },
+        { "topic": "financial_business_models", "practice": "Ardent Health acquires Boone Health for $47M (smaller-scale nonprofit-to-for-profit consolidation pattern)", "source": "Becker's Hospital Review", "date": "2026-11-12" },
+        { "topic": "hr_staff_management", "practice": "Bain & Company 'US Front Line of Healthcare 2026': physician eNPS collapsed from 33 (2024) to 6 (2026); respect/dignity, not burnout, now top attrition driver; 88-point eNPS gap for physicians engaged in decision-making; 25% considering switching employers", "source": "Bain & Company", "date": "2026-11-16" },
+        { "topic": "hr_staff_management", "practice": "Russia MOH Order No. 167n mandatory-mentorship outcomes report (due 2026-11-01) still not found published in open sources as of 2026-11-20", "source": "government.ru / nacmedpalata.ru (status check, no publication found)", "date": "deadline 2026-11-01, not found as of 2026-11-20" },
+        { "topic": "hr_staff_management", "practice": "Aktion Meditsina/Vrachi RF survey (via Kommersant): 74% of 597 Russian physicians willing to mentor, but only 18% unconditionally; 39% condition it on 20-50% pay uplift; 26% unwilling", "source": "Kommersant", "date": "undated (unconfirmed)" },
+        { "topic": "patient_experience_marketing", "practice": "Named physician (not clinic brand) cited as primary booking driver for 40.2% of patients; lead cost up ~10% amid VAT increase to 22%", "source": "sostav.ru", "date": "2026-11-03 (headline only, full text unverified)" },
+        { "topic": "clinic_network_management", "practice": "Parkview Health/Ovation Healthcare shared-services model (see financial_business_models) is the closest-yet structural analogue to a management company running back-office for differently-branded, operationally autonomous clinics", "source": "Parkview Health / Becker's Hospital Review", "date": "2026-11-09" },
+        { "topic": "clinic_network_management", "practice": "EMC holding (YUMG) merges with St. Petersburg women's-health/maternity network Skandinaviya/Ava-Peter; cross-network executive rotation (ex-Mat' i Ditya leader installed to head Skandinaviya); H1 2026 revenue ~EUR198M (+~50% YoY, mostly from consolidation)", "source": "dp.ru / marketpower.pro", "date": "announced 2025-12-30, consolidation from 2026-07 (background, out of strict window)" },
+        { "topic": "clinic_network_management", "practice": "Providence Health operational turnaround playbook (CEO Erik Wexler): fewer subsidiaries, cutting underused service lines, reduced agency-labor reliance, limiting concurrent initiatives; turned multi-year losses into positive operating margin", "source": "Becker's Hospital Review", "date": "background, exact date unconfirmed (~late 2025/early 2026)" },
+        { "topic": "global_benchmarks", "practice": "Providence CEO Erik Wexler: operational improvements should start from frontline staff input rather than top-down C-suite mandates", "source": "Chief Healthcare Executive", "date": "2026-11-09" },
+        { "topic": "global_benchmarks", "practice": "Cleveland Clinic '10 and 5' growth philosophy plus April 2026 Luminai partnership automating referral management across 23 hospitals", "source": "Becker's Hospital Review", "date": "2026-04 (background, out of strict window)" }
+      ],
+      "known_gaps": [
+        "Parkview/Ovation and YUMG/Skandinaviya are the best-yet analogues found for multi-profile back-office standardization under one management company, but both are large hospital systems/holdings, not small private clinics - the small-clinic-scale version of this gap remains open (seventh consecutive cycle tracking it)",
+        "Operational management and patient experience/marketing topics remained thin in-window again this cycle; relied on background material clearly flagged",
+        "Russia MOH Order No. 167n mandatory-mentorship outcomes report (due 2026-11-01) still not found published - carry forward to next cycle for a direct check",
+        "ISQua Dublin 2026 post-conference outcomes thread dropped from active tracking (over 7 weeks post-conference with no results indexed)",
+        "Network access (WebFetch) to several key domains (beckershospitalreview.com, mckinsey.com, deloitte.com, mgma.com, healthaffairs.org, grantthornton.com, surgerycenterok.com, reason.com, kommersant.ru) was blocked by this session's network policy; most facts sourced via WebSearch snippet aggregation rather than direct page verification - recommend manual spot-checks before external use"
+      ]
     }
   ]
 }
