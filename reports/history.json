@@ -310,6 +310,68 @@
         "ISQua Dublin 2026 post-conference outcomes thread dropped from active tracking (over 7 weeks post-conference with no results indexed)",
         "Network access (WebFetch) to several key domains (beckershospitalreview.com, mckinsey.com, deloitte.com, mgma.com, healthaffairs.org, grantthornton.com, surgerycenterok.com, reason.com, kommersant.ru) was blocked by this session's network policy; most facts sourced via WebSearch snippet aggregation rather than direct page verification - recommend manual spot-checks before external use"
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "period_covered": "2026-11-20 to 2026-12-04, plus select older 2026 background items (back to ~2026-06) explicitly flagged as out-of-window where in-window material was thin",
+      "report_md": "reports/2026-12-04_healthcare_management_report.md",
+      "report_docx": "reports/2026-12-04_healthcare_management_report.docx",
+      "run_type": "biweekly",
+      "topics_covered": [
+        "operational_management",
+        "digital_ai_management",
+        "quality_accreditation",
+        "financial_business_models",
+        "hr_staff_management",
+        "patient_experience_marketing",
+        "clinic_network_management",
+        "global_benchmarks"
+      ],
+      "topics_thin_this_cycle": [
+        "operational_management",
+        "quality_accreditation"
+      ],
+      "clinic_spotlight": {
+        "clinic": "Aravind Eye Care System",
+        "location": "India (main campus Madurai, Tamil Nadu; multi-site network incl. outreach vision centres and screening camps)",
+        "profile": "non-profit-structured ophthalmology chain (high-volume cataract surgery) - specialty outside UK portfolio",
+        "angles_covered": [
+          "unusual_business_process (cross-subsidy: each paying patient funds ~3-4 free surgeries; in-house IOL manufacturing via Aurolab to cut costs; HBS-cited ~$50 vs ~$3000 US cost figure explicitly flagged as unverified student-case claim)",
+          "unique_pjm (camp screening -> free transport -> single-visit surgery with no waitlist -> non-clinical staff escort throughout -> follow-up camp ~1 month later; historical sourcing 2010-2019, no 2024-25 confirmation found that logistics are unchanged - explicitly flagged as a data-currency gap)"
+        ]
+      },
+      "practices_and_sources": [
+        { "topic": "operational_management", "practice": "symplr Time and Scheduling: AI-assisted shift scheduling/timekeeping for hospitals, manager approves AI recommendations; more AI features planned 2027", "source": "hitconsultant.net / webull.com", "date": "2026-10-26 (background, out of strict window)" },
+        { "topic": "operational_management", "practice": "UnityAI AI staffing platform for outpatient clinics adjusts staffing levels to predicted patient flow", "source": "Becker's ASC Review (via search aggregation, date unconfirmed)", "date": "2026 (date unconfirmed)" },
+        { "topic": "operational_management", "practice": "Lean Six Sigma pilot: rooming patients first and pushing admin/paperwork to end of visit cut perceived wait with no added staff/space", "source": "American Journal of Managed Care", "date": "2021 (background, first appearance in this series)" },
+        { "topic": "digital_ai_management", "practice": "Framework for AI in patient communication: automate repeatable admin tasks (reminders, confirmations), escalate ambiguous/emotionally sensitive interactions to humans", "source": "Healthcare IT Today (guest article)", "date": "2026-11-24" },
+        { "topic": "digital_ai_management", "practice": "Healthcare CRM evolving into unified patient-engagement hubs combining admin, clinical and consumer-facing processes; AI-driven segmentation and predictive outreach", "source": "ISG Research", "date": "2026 (exact date unconfirmed)" },
+        { "topic": "digital_ai_management", "practice": "Preprint: AI-enabled CRM across 4 large implementations supported improvements in affordability, adherence, access (small/early-stage evidence)", "source": "JMIR Medical Informatics preprint", "date": "2026" },
+        { "topic": "digital_ai_management", "practice": "RU market: ~46% of medical organizations plan active digital investment in 2026, but ~70% of automation targets regulatory-compliance processes rather than efficiency; no-show rate up to 20% addressed via CRM trigger messaging", "source": "Kommersant / workspace.ru", "date": "2026 (exact dates unconfirmed)" },
+        { "topic": "quality_accreditation", "practice": "Joint Commission accreditation overhaul: standards cut from 1551 to 774, consolidated into 14 National Performance Goals replacing National Patient Safety Goals; cannot waive CMS Conditions of Participation", "source": "FierceHealthcare / AHA News / Becker's Hospital Review", "date": "announced 2025-06-30, rollout continuing into 2026 (background, first appearance in this series)" },
+        { "topic": "quality_accreditation", "practice": "SE Asia private hospitals increasingly hold dual/triple accreditation (JCI + ACHS) as a marketing asset, not just compliance; Thailand has 62 JCI-accredited hospitals (2024-25), most in the region", "source": "ITIJ / usasean.org", "date": "2026" },
+        { "topic": "quality_accreditation", "practice": "JCI Ambulatory Care Accreditation 4th edition (current as of 2019-07-01) explicitly covers ambulatory surgery, fertility, and cosmetic surgery centers - no newer edition found", "source": "jointcommissioninternational.org", "date": "standard dated 2019, checked 2026" },
+        { "topic": "financial_business_models", "practice": "Concierge/membership medicine shifting to 'small panel + paid add-on services' to raise revenue per member without expanding panel size", "source": "Baker Donelson, State of Concierge and Consumer Medicine 2026", "date": "2026" },
+        { "topic": "financial_business_models", "practice": "Market pricing snapshot: membership tiers from $35/month (TRT) to $20,000/year (premium concierge); most longevity-clinic offers cluster well below the top tier", "source": "Pabau", "date": "checked 2026-11-13" },
+        { "topic": "financial_business_models", "practice": "Value-based care can sustain both large physician groups and small private practices, but administrative complexity remains a major adoption barrier", "source": "American Medical Association", "date": "2025-07 (background, first appearance in this series)" },
+        { "topic": "hr_staff_management", "practice": "AAPPR survey of 158 recruiters: only 39% have a formal physician retention strategy; mentorship appears in 55% of formal strategies but is offered informally by 61% of orgs; lack of mentorship cited by only 9% as a reason for leaving vs. compensation (39%) and work-life balance (34%)", "source": "AAPPR (via ama-assn.org)", "date": "2026" },
+        { "topic": "hr_staff_management", "practice": "WHO Global Code of Practice on the International Recruitment of Health Personnel, 2nd edition: scope extended to care/support workers, addresses health-emergency recruitment, encourages source/destination country co-investment partnerships", "source": "WHO", "date": "2026-11" },
+        { "topic": "patient_experience_marketing", "practice": "Ease of navigation/booking cited as the top reason patients switch healthcare providers - operational friction rivals clinical quality as a loyalty driver", "source": "Accenture, Health Provider Loyalty report", "date": "undated (background)" },
+        { "topic": "patient_experience_marketing", "practice": "NPS vs. satisfaction: satisfaction and loyalty are distinct constructs; Ascension Health adopted NPS in 2006 as its core patient-experience metric after satisfaction surveys failed to predict loyalty", "source": "Bain & Company / Healthcare Finance News", "date": "2006 case, cited 2026 (first appearance in this series)" },
+        { "topic": "clinic_network_management", "practice": "Private equity continues building multi-site platforms from fragmented specialty practices in urology, ophthalmology, behavioral health, and aesthetics/med spa", "source": "Dykema industry survey", "date": "2026" },
+        { "topic": "clinic_network_management", "practice": "H1 2026 healthcare M&A market more selective: strategic capability acquisitions replacing broad consolidation; PE activity down; 56 hospital/health-system deals through Q3 2026 already exceed all of 2025", "source": "KPMG / Kaufman Hall (via MarketScale)", "date": "2026-11-27" },
+        { "topic": "clinic_network_management", "practice": "Post-merger integration risk: payer re-enrollment after a tax-ID change is a hard-deadline item that is often underweighted in deal planning; back-office/systems integration determines consolidation success more than the deal itself", "source": "MarketScale / PwC", "date": "2026-11-27 / 2026-10 (PwC background)" },
+        { "topic": "global_benchmarks", "practice": "SE Asia medical-tourism hubs: Thailand holds ~half of APAC medical tourism volume; many private hospitals run dedicated multilingual international-patient departments; Singapore positions on premium price for top clinical standards", "source": "Risk Advisory / ITIJ / Nation Thailand", "date": "2026" },
+        { "topic": "global_benchmarks", "practice": "World Healthcare Week/WHX (rebranded Arab Health), Dubai, 25-29 Jan 2027, adds Pharma, Biotech, Longevity and Wellness as new industry tracks; 4,200+ exhibitors, 90,000+ attendees from 195+ countries claimed by organizers", "source": "World Healthcare Week/WHX organizers", "date": "2026 (event date 2027-01)" },
+        { "topic": "global_benchmarks", "practice": "Solo/small practices (2-10 physicians) make up 99% of US office-based physician practices; large systems can influence them via shared information, resources and protocols - a 'hub + small-practice network' structure is institutionally recognized as viable", "source": "National Academies workshop summary", "date": "background, exact date unconfirmed" }
+      ],
+      "known_gaps": [
+        "Operational management and quality/accreditation topics remained thin in-window again this cycle; relied on background material clearly flagged (symplr, UnityAI, Joint Commission overhaul, SE Asia accreditation trend)",
+        "Several key publisher domains (beckershospitalreview.com, healthcareittoday.com, marketscale.com) were blocked by this session's network policy for direct WebFetch; facts sourced via WebSearch snippet aggregation rather than direct page verification - recommend manual spot-checks before external use",
+        "No fresh (within-window) Deloitte or Health Affairs material found this cycle despite targeted searches",
+        "Aravind Eye Care System clinic-spotlight PJM details (free transport, non-clinical escort) are sourced from 2010-2019 material; no 2024-25 source confirming current practice was found - flagged explicitly in the report",
+        "The small-private-clinic-scale analogue to multi-profile back-office standardization (the gap tracked across prior cycles) remains open; this cycle's closest analogues (PE specialty roll-ups, Parkview/Ovation-style shared services) are still larger-scale than the UK's own portfolio"
+      ]
     }
   ]
 }
