@@ -18,27 +18,132 @@
         "global_benchmarks"
       ],
       "practices_and_sources": [
-        { "topic": "operational_management", "practice": "AI-driven shift/staffing scheduling systems for clinics", "source": "Healthcare Brew", "date": "2026-08-13" },
-        { "topic": "operational_management", "practice": "Rising patient no-show rates linked to cost burden (MGMA Stat poll)", "source": "MGMA", "date": "2026-08-11" },
-        { "topic": "digital_ai_management", "practice": "CFO Playbook for AI in revenue cycle management", "source": "HFMA", "date": "2026-08-25" },
-        { "topic": "digital_ai_management", "practice": "Warning: AI revenue-cycle success measured by tasks not financial outcomes", "source": "MedEvolve / PRNewswire", "date": "2026-08-03" },
-        { "topic": "digital_ai_management", "practice": "Agentic AI expected value in administrative burden reduction (Midyear Outlook)", "source": "Deloitte", "date": "2026-08-06" },
-        { "topic": "quality_accreditation", "practice": "Sixth consecutive JCI accreditation cycle at mid-size private hospital", "source": "Clinica Hospital San Fernando (Panama)", "date": "2026-08-20" },
-        { "topic": "quality_accreditation", "practice": "First private dental clinic in Turkey to achieve JCI (Ambulatory Care Program)", "source": "Esnan Dental Clinics / Dental Tribune", "date": "2026-08 (early)" },
-        { "topic": "quality_accreditation", "practice": "Cyber Resilience Readiness certification scope expanded to health systems", "source": "Joint Commission", "date": "2026-09-01" },
-        { "topic": "financial_business_models", "practice": "Subscription model for sleep/longevity diagnostics (SleepLongevityAge)", "source": "Dumbo Health", "date": "2026-07-08" },
-        { "topic": "financial_business_models", "practice": "EBITDA valuation framework tied to platform quality for outpatient specialty clinics", "source": "Auxo Capital Advisors", "date": "2026-08-30" },
-        { "topic": "hr_staff_management", "practice": "Mandatory physician mentorship program in Russia, readiness survey", "source": "Kommersant / Aktion Media", "date": "2026-08-04" },
-        { "topic": "hr_staff_management", "practice": "Ambient AI scribes reduce clinician burnout (51.9% to 38.8%)", "source": "PubMed study", "date": "2026-07-22 (coverage)" },
-        { "topic": "hr_staff_management", "practice": "PTO redesign (use-it-or-lose-it) as burnout/retention lever", "source": "UofL Health / Becker's Hospital Review", "date": "undated" },
-        { "topic": "patient_experience_marketing", "practice": "Wait time under 15 min correlates with 30+ point NPS gap; CMS HCAHPS 2.0", "source": "CustomerGauge", "date": "2026 benchmark" },
-        { "topic": "patient_experience_marketing", "practice": "Online reviews as pass/fail filter before booking", "source": "Rater8 survey / DoctorConnect", "date": "2025 survey, 2026 coverage" },
-        { "topic": "clinic_network_management", "practice": "State-level crackdown on PE/MSO healthcare deals (25 states)", "source": "Stateline", "date": "2026-08-25" },
-        { "topic": "clinic_network_management", "practice": "Joint-venture (not merger) model for combining networks of different profiles", "source": "AdventHealth / Intermountain Health", "date": "2026-08-06" },
-        { "topic": "clinic_network_management", "practice": "Acquisition + founder-physician retention as network growth model", "source": "Ivy Fertility", "date": "2026-09-09" },
-        { "topic": "global_benchmarks", "practice": "Strategic focus over geographic sprawl (European business exit)", "source": "Ramsay Health Care / Ramsay Sante", "date": "2026-08-26" },
-        { "topic": "global_benchmarks", "practice": "Multiyear innovation partnerships with AI startups instead of one-off pilots", "source": "Mayo Clinic Platform Accelerate", "date": "2026-09-03" },
-        { "topic": "global_benchmarks", "practice": "Accreditation + price transparency as medical tourism hub strategy", "source": "Thailand / Malaysia national programs", "date": "2026 (background)" }
+        {
+          "topic": "operational_management",
+          "practice": "AI-driven shift/staffing scheduling systems for clinics",
+          "source": "Healthcare Brew",
+          "date": "2026-08-13"
+        },
+        {
+          "topic": "operational_management",
+          "practice": "Rising patient no-show rates linked to cost burden (MGMA Stat poll)",
+          "source": "MGMA",
+          "date": "2026-08-11"
+        },
+        {
+          "topic": "digital_ai_management",
+          "practice": "CFO Playbook for AI in revenue cycle management",
+          "source": "HFMA",
+          "date": "2026-08-25"
+        },
+        {
+          "topic": "digital_ai_management",
+          "practice": "Warning: AI revenue-cycle success measured by tasks not financial outcomes",
+          "source": "MedEvolve / PRNewswire",
+          "date": "2026-08-03"
+        },
+        {
+          "topic": "digital_ai_management",
+          "practice": "Agentic AI expected value in administrative burden reduction (Midyear Outlook)",
+          "source": "Deloitte",
+          "date": "2026-08-06"
+        },
+        {
+          "topic": "quality_accreditation",
+          "practice": "Sixth consecutive JCI accreditation cycle at mid-size private hospital",
+          "source": "Clinica Hospital San Fernando (Panama)",
+          "date": "2026-08-20"
+        },
+        {
+          "topic": "quality_accreditation",
+          "practice": "First private dental clinic in Turkey to achieve JCI (Ambulatory Care Program)",
+          "source": "Esnan Dental Clinics / Dental Tribune",
+          "date": "2026-08 (early)"
+        },
+        {
+          "topic": "quality_accreditation",
+          "practice": "Cyber Resilience Readiness certification scope expanded to health systems",
+          "source": "Joint Commission",
+          "date": "2026-09-01"
+        },
+        {
+          "topic": "financial_business_models",
+          "practice": "Subscription model for sleep/longevity diagnostics (SleepLongevityAge)",
+          "source": "Dumbo Health",
+          "date": "2026-07-08"
+        },
+        {
+          "topic": "financial_business_models",
+          "practice": "EBITDA valuation framework tied to platform quality for outpatient specialty clinics",
+          "source": "Auxo Capital Advisors",
+          "date": "2026-08-30"
+        },
+        {
+          "topic": "hr_staff_management",
+          "practice": "Mandatory physician mentorship program in Russia, readiness survey",
+          "source": "Kommersant / Aktion Media",
+          "date": "2026-08-04"
+        },
+        {
+          "topic": "hr_staff_management",
+          "practice": "Ambient AI scribes reduce clinician burnout (51.9% to 38.8%)",
+          "source": "PubMed study",
+          "date": "2026-07-22 (coverage)"
+        },
+        {
+          "topic": "hr_staff_management",
+          "practice": "PTO redesign (use-it-or-lose-it) as burnout/retention lever",
+          "source": "UofL Health / Becker's Hospital Review",
+          "date": "undated"
+        },
+        {
+          "topic": "patient_experience_marketing",
+          "practice": "Wait time under 15 min correlates with 30+ point NPS gap; CMS HCAHPS 2.0",
+          "source": "CustomerGauge",
+          "date": "2026 benchmark"
+        },
+        {
+          "topic": "patient_experience_marketing",
+          "practice": "Online reviews as pass/fail filter before booking",
+          "source": "Rater8 survey / DoctorConnect",
+          "date": "2025 survey, 2026 coverage"
+        },
+        {
+          "topic": "clinic_network_management",
+          "practice": "State-level crackdown on PE/MSO healthcare deals (25 states)",
+          "source": "Stateline",
+          "date": "2026-08-25"
+        },
+        {
+          "topic": "clinic_network_management",
+          "practice": "Joint-venture (not merger) model for combining networks of different profiles",
+          "source": "AdventHealth / Intermountain Health",
+          "date": "2026-08-06"
+        },
+        {
+          "topic": "clinic_network_management",
+          "practice": "Acquisition + founder-physician retention as network growth model",
+          "source": "Ivy Fertility",
+          "date": "2026-09-09"
+        },
+        {
+          "topic": "global_benchmarks",
+          "practice": "Strategic focus over geographic sprawl (European business exit)",
+          "source": "Ramsay Health Care / Ramsay Sante",
+          "date": "2026-08-26"
+        },
+        {
+          "topic": "global_benchmarks",
+          "practice": "Multiyear innovation partnerships with AI startups instead of one-off pilots",
+          "source": "Mayo Clinic Platform Accelerate",
+          "date": "2026-09-03"
+        },
+        {
+          "topic": "global_benchmarks",
+          "practice": "Accreditation + price transparency as medical tourism hub strategy",
+          "source": "Thailand / Malaysia national programs",
+          "date": "2026 (background)"
+        }
       ],
       "known_gaps": [
         "No strong in-window Lean/Six Sigma or patient-flow case study found",
@@ -63,18 +168,78 @@
         "global_benchmarks"
       ],
       "practices_and_sources": [
-        { "topic": "operational_management", "practice": "Gemba boards (visual management) 5-year ROI $2.85M, 3000+ staff suggestions, Truman VA Medical Center", "source": "Journal of Healthcare Management", "date": "2026-09 (issue Sep-Oct)" },
-        { "topic": "digital_ai_management", "practice": "~36% of healthcare leaders using agentic AI for scheduling/contact-center workflows (Becker's conference signal)", "source": "Becker's Hospital Review", "date": "2026-09-14/17" },
-        { "topic": "quality_accreditation", "practice": "CMS extended DNV Healthcare USA (NIAHO) accreditation approval to 2032, ISO 9001-based alternative to JCI", "source": "Federal Register", "date": "2026-09-17" },
-        { "topic": "financial_business_models", "practice": "Membership/subscription primary care model as physician retention tool amid physician shortage (Vermont)", "source": "VTDigger", "date": "2026-09-11" },
-        { "topic": "hr_staff_management", "practice": "Burnout framed as structural/organizational issue, not wellness issue (Moronski, TruMerit/UPenn)", "source": "JONA / PubMed", "date": "2026-07 (approx, unconfirmed)" },
-        { "topic": "patient_experience_marketing", "practice": "Patient loyalty mediated by switching costs and clinic reputation, incl. risk of losing patient when their doctor leaves (Taiwan)", "source": "BMC Health Services Research", "date": "2026 (unconfirmed)" },
-        { "topic": "clinic_network_management", "practice": "Sanford Health / North Memorial Health merger completed with $600M in binding 10-year infrastructure commitments", "source": "Sanford Health / Dakota News Now", "date": "2026-09-01" },
-        { "topic": "clinic_network_management", "practice": "PE investors shifting from passive oversight to operational competencies inside portfolio companies (HPE Miami 2026)", "source": "McKinsey", "date": "2026-05-06" },
-        { "topic": "global_benchmarks", "practice": "Cleveland Clinic Abu Dhabi (M42) GS1 supply chain standardization: 75% stockout reduction, zero cancelled high-acuity surgeries", "source": "GS1 Healthcare Case Studies / GS1 UAE", "date": "2026-06/07 (unconfirmed exact date)" },
-        { "topic": "global_benchmarks", "practice": "Mayo Clinic AI governance: broad idea generation, narrow centralized approval, 500+ models deployed", "source": "Axios", "date": "2026-08-16" },
-        { "topic": "global_benchmarks", "practice": "Kaiser Permanente Q2 2026 operating income $1.7B (4.6% margin), +$600M YoY", "source": "Kaiser Permanente", "date": "2026-08-14" },
-        { "topic": "global_benchmarks", "practice": "Longevium (Dubai) boutique longevity network expanding to Bali, continuity-of-care-across-locations model", "source": "Gulf News", "date": "2026-09-17 (source unverified)" }
+        {
+          "topic": "operational_management",
+          "practice": "Gemba boards (visual management) 5-year ROI $2.85M, 3000+ staff suggestions, Truman VA Medical Center",
+          "source": "Journal of Healthcare Management",
+          "date": "2026-09 (issue Sep-Oct)"
+        },
+        {
+          "topic": "digital_ai_management",
+          "practice": "~36% of healthcare leaders using agentic AI for scheduling/contact-center workflows (Becker's conference signal)",
+          "source": "Becker's Hospital Review",
+          "date": "2026-09-14/17"
+        },
+        {
+          "topic": "quality_accreditation",
+          "practice": "CMS extended DNV Healthcare USA (NIAHO) accreditation approval to 2032, ISO 9001-based alternative to JCI",
+          "source": "Federal Register",
+          "date": "2026-09-17"
+        },
+        {
+          "topic": "financial_business_models",
+          "practice": "Membership/subscription primary care model as physician retention tool amid physician shortage (Vermont)",
+          "source": "VTDigger",
+          "date": "2026-09-11"
+        },
+        {
+          "topic": "hr_staff_management",
+          "practice": "Burnout framed as structural/organizational issue, not wellness issue (Moronski, TruMerit/UPenn)",
+          "source": "JONA / PubMed",
+          "date": "2026-07 (approx, unconfirmed)"
+        },
+        {
+          "topic": "patient_experience_marketing",
+          "practice": "Patient loyalty mediated by switching costs and clinic reputation, incl. risk of losing patient when their doctor leaves (Taiwan)",
+          "source": "BMC Health Services Research",
+          "date": "2026 (unconfirmed)"
+        },
+        {
+          "topic": "clinic_network_management",
+          "practice": "Sanford Health / North Memorial Health merger completed with $600M in binding 10-year infrastructure commitments",
+          "source": "Sanford Health / Dakota News Now",
+          "date": "2026-09-01"
+        },
+        {
+          "topic": "clinic_network_management",
+          "practice": "PE investors shifting from passive oversight to operational competencies inside portfolio companies (HPE Miami 2026)",
+          "source": "McKinsey",
+          "date": "2026-05-06"
+        },
+        {
+          "topic": "global_benchmarks",
+          "practice": "Cleveland Clinic Abu Dhabi (M42) GS1 supply chain standardization: 75% stockout reduction, zero cancelled high-acuity surgeries",
+          "source": "GS1 Healthcare Case Studies / GS1 UAE",
+          "date": "2026-06/07 (unconfirmed exact date)"
+        },
+        {
+          "topic": "global_benchmarks",
+          "practice": "Mayo Clinic AI governance: broad idea generation, narrow centralized approval, 500+ models deployed",
+          "source": "Axios",
+          "date": "2026-08-16"
+        },
+        {
+          "topic": "global_benchmarks",
+          "practice": "Kaiser Permanente Q2 2026 operating income $1.7B (4.6% margin), +$600M YoY",
+          "source": "Kaiser Permanente",
+          "date": "2026-08-14"
+        },
+        {
+          "topic": "global_benchmarks",
+          "practice": "Longevium (Dubai) boutique longevity network expanding to Bali, continuity-of-care-across-locations model",
+          "source": "Gulf News",
+          "date": "2026-09-17 (source unverified)"
+        }
       ],
       "known_gaps": [
         "No dated back-office consolidation case study across differently-profiled clinics within one management company",
@@ -99,21 +264,96 @@
         "global_benchmarks"
       ],
       "practices_and_sources": [
-        { "topic": "operational_management", "practice": "Earlier AI-driven pre-op patient readiness outreach cut targeted late surgical cancellations by 50%", "source": "Becker's Hospital Review (OHSU)", "date": "2026-09-23" },
-        { "topic": "operational_management", "practice": "More specialists does not shorten wait times (induced-demand effect); triage/self-scheduling/APP-led intake as alternatives", "source": "NEJM Catalyst", "date": "2026-09-15" },
-        { "topic": "digital_ai_management", "practice": "AI in revenue cycle management requires baseline metric, ROI target and named accountable owner per use case", "source": "HFMA", "date": "2026-09-21" },
-        { "topic": "digital_ai_management", "practice": "Ambient AI scribes cut documentation time by 69.1% (simulated primary-care encounters)", "source": "JAMIA Open / University of Toronto", "date": "2026-09-15/16" },
-        { "topic": "quality_accreditation", "practice": "Systematic review finds no empirical studies on JCI accreditation effectiveness specifically in outpatient/ambulatory surgery (80 publications reviewed)", "source": "Healthcare (MDPI)", "date": "2026-09 (early, unconfirmed exact day)" },
-        { "topic": "financial_business_models", "practice": "Franchise density-then-expansion scaling model: 568 franchises in 6 months, ~80% concentrated in one region, target 1000 by FY27", "source": "Outlook Business (Chandan Healthcare, India)", "date": "2026-09-23" },
-        { "topic": "hr_staff_management", "practice": "\"Culture CPR\" (Celebration, Purpose, honest feedback) as retention lever vs. pay increases; 25-35% first-year turnover cited", "source": "Medical Economics", "date": "2026-09-24" },
-        { "topic": "hr_staff_management", "practice": "Russian regions add financial incentives (grants, housing compensation) for physician mentorship; new federal mentor award; Minzdrav/FFOMS confirm mentorship as mandatory HR element for private OMS clinics", "source": "Vademecum", "date": "2026-08-06" },
-        { "topic": "patient_experience_marketing", "practice": "Non-clinical friction (booking, front desk, portal) is the primary loyalty driver; 'very easy' experience correlates with ~90% retention (10,000-consumer survey)", "source": "Medical Economics", "date": "2026-09-22" },
-        { "topic": "patient_experience_marketing", "practice": "Simply asking for a review raised conversion; share of patients rarely/never leaving reviews fell from 56% to 42% YoY", "source": "Medical Economics", "date": "2026-09-22 (cluster)" },
-        { "topic": "clinic_network_management", "practice": "Post-merger integration quality (not deal terms) determines M&A success (McGuireWoods Healthcare Growth & Operations Conference)", "source": "LevinPro Healthcare", "date": "2026-09-18/24" },
-        { "topic": "clinic_network_management", "practice": "Physician groups = 29% of all healthcare M&A deals; tuck-ins outweigh new platforms; multiple compression in saturated roll-up niches (dental, aesthetic ophthalmology, dermatology)", "source": "LevinPro Healthcare", "date": "2026-09-21" },
-        { "topic": "clinic_network_management", "practice": "WVU Health System acquiring 5-hospital Independence Health System, $800M committed investment, closing Sept/Oct 2026", "source": "Becker's Hospital Review", "date": "2026-09 (closing window; announced 2026-06)" },
-        { "topic": "global_benchmarks", "practice": "Magrabi Health (Saudi/Gulf ophthalmology network) first global specialty-network 'Network of Excellence' accreditation via Surgical Review Corporation", "source": "HealthcareMEA (source unverified)", "date": "2026-09-15" },
-        { "topic": "global_benchmarks", "practice": "PureHealth (Abu Dhabi) cross-border integration of Hellenic Healthcare Group: revenue +9%, net profit +20%, EBITDA +24% YoY (H1 2026)", "source": "Economy Middle East", "date": "2026-07-31" }
+        {
+          "topic": "operational_management",
+          "practice": "Earlier AI-driven pre-op patient readiness outreach cut targeted late surgical cancellations by 50%",
+          "source": "Becker's Hospital Review (OHSU)",
+          "date": "2026-09-23"
+        },
+        {
+          "topic": "operational_management",
+          "practice": "More specialists does not shorten wait times (induced-demand effect); triage/self-scheduling/APP-led intake as alternatives",
+          "source": "NEJM Catalyst",
+          "date": "2026-09-15"
+        },
+        {
+          "topic": "digital_ai_management",
+          "practice": "AI in revenue cycle management requires baseline metric, ROI target and named accountable owner per use case",
+          "source": "HFMA",
+          "date": "2026-09-21"
+        },
+        {
+          "topic": "digital_ai_management",
+          "practice": "Ambient AI scribes cut documentation time by 69.1% (simulated primary-care encounters)",
+          "source": "JAMIA Open / University of Toronto",
+          "date": "2026-09-15/16"
+        },
+        {
+          "topic": "quality_accreditation",
+          "practice": "Systematic review finds no empirical studies on JCI accreditation effectiveness specifically in outpatient/ambulatory surgery (80 publications reviewed)",
+          "source": "Healthcare (MDPI)",
+          "date": "2026-09 (early, unconfirmed exact day)"
+        },
+        {
+          "topic": "financial_business_models",
+          "practice": "Franchise density-then-expansion scaling model: 568 franchises in 6 months, ~80% concentrated in one region, target 1000 by FY27",
+          "source": "Outlook Business (Chandan Healthcare, India)",
+          "date": "2026-09-23"
+        },
+        {
+          "topic": "hr_staff_management",
+          "practice": "\"Culture CPR\" (Celebration, Purpose, honest feedback) as retention lever vs. pay increases; 25-35% first-year turnover cited",
+          "source": "Medical Economics",
+          "date": "2026-09-24"
+        },
+        {
+          "topic": "hr_staff_management",
+          "practice": "Russian regions add financial incentives (grants, housing compensation) for physician mentorship; new federal mentor award; Minzdrav/FFOMS confirm mentorship as mandatory HR element for private OMS clinics",
+          "source": "Vademecum",
+          "date": "2026-08-06"
+        },
+        {
+          "topic": "patient_experience_marketing",
+          "practice": "Non-clinical friction (booking, front desk, portal) is the primary loyalty driver; 'very easy' experience correlates with ~90% retention (10,000-consumer survey)",
+          "source": "Medical Economics",
+          "date": "2026-09-22"
+        },
+        {
+          "topic": "patient_experience_marketing",
+          "practice": "Simply asking for a review raised conversion; share of patients rarely/never leaving reviews fell from 56% to 42% YoY",
+          "source": "Medical Economics",
+          "date": "2026-09-22 (cluster)"
+        },
+        {
+          "topic": "clinic_network_management",
+          "practice": "Post-merger integration quality (not deal terms) determines M&A success (McGuireWoods Healthcare Growth & Operations Conference)",
+          "source": "LevinPro Healthcare",
+          "date": "2026-09-18/24"
+        },
+        {
+          "topic": "clinic_network_management",
+          "practice": "Physician groups = 29% of all healthcare M&A deals; tuck-ins outweigh new platforms; multiple compression in saturated roll-up niches (dental, aesthetic ophthalmology, dermatology)",
+          "source": "LevinPro Healthcare",
+          "date": "2026-09-21"
+        },
+        {
+          "topic": "clinic_network_management",
+          "practice": "WVU Health System acquiring 5-hospital Independence Health System, $800M committed investment, closing Sept/Oct 2026",
+          "source": "Becker's Hospital Review",
+          "date": "2026-09 (closing window; announced 2026-06)"
+        },
+        {
+          "topic": "global_benchmarks",
+          "practice": "Magrabi Health (Saudi/Gulf ophthalmology network) first global specialty-network 'Network of Excellence' accreditation via Surgical Review Corporation",
+          "source": "HealthcareMEA (source unverified)",
+          "date": "2026-09-15"
+        },
+        {
+          "topic": "global_benchmarks",
+          "practice": "PureHealth (Abu Dhabi) cross-border integration of Hellenic Healthcare Group: revenue +9%, net profit +20%, EBITDA +24% YoY (H1 2026)",
+          "source": "Economy Middle East",
+          "date": "2026-07-31"
+        }
       ],
       "known_gaps": [
         "No dated back-office consolidation case study across differently-profiled clinics within one management company (third consecutive report with this gap)",
@@ -140,16 +380,66 @@
         "global_benchmarks"
       ],
       "practices_and_sources": [
-        { "topic": "operational_management", "practice": "Explainable, fairness-constrained AI nurse scheduling (pre/post study, 671-bed Taiwan hospital, 156 nurses): explanation engagement correlated with satisfaction (r=0.456, p<.001)", "source": "JMIR Nursing 2026;9:e94450", "date": "accepted 2026-05-05 (exact publication date unconfirmed)" },
-        { "topic": "digital_ai_management", "practice": "GE HealthCare CareIntellect for Operations: 72-hour AI capacity-forecasting SaaS app; first evaluation sites Duke Health and Queen's Health Systems", "source": "GE HealthCare / Fierce Healthcare", "date": "2026-09-15" },
-        { "topic": "digital_ai_management", "practice": "MGMA Stat poll: technology ranks 3rd (21%) among complexity drivers through 2036, behind payment (35%) and workforce (25%)", "source": "MGMA", "date": "2026-09-29" },
-        { "topic": "financial_business_models", "practice": "Hims & Hers Q2 2026 subscription economics: revenue +38%, subscribers to 2.89M, but gross margin fell 76%->64% on richer/costlier product mix", "source": "Hims & Hers Health Inc. / beancount.io analysis", "date": "results 2026-08-10, analysis 2026-09-26" },
-        { "topic": "hr_staff_management", "practice": "Harris Poll 2026 Healthcare Workforce Barometer: employers underestimate flight risk (39% vs workers' own 59%); burnout (51%, +15pp YoY) cited by workers as top exit reason vs employers citing lack of advancement (47%)", "source": "The Harris Poll / Chief Healthcare Executive", "date": "2026-09-16" },
-        { "topic": "hr_staff_management", "practice": "CHRO hiring surge in US health systems (>=25 appointments since Jan 2026, vs 11 in all of 2025); role mandate broadening, 1-year retention as success metric", "source": "Becker's Hospital Review", "date": "~2026-09-29/30 (exact date unconfirmed)" },
-        { "topic": "hr_staff_management", "practice": "Four US health-system CHROs' 'nonnegotiable' 2026 workforce investments (frontline leader capability, $8.9M benefits reinvestment at Baystate, skill-based hiring at Freeman)", "source": "Becker's Hospital Review", "date": "~2026-09-25/29 (exact date unconfirmed)" },
-        { "topic": "patient_experience_marketing", "practice": "Accenture 'uncertain middle' patient loyalty concept: likelihood to stay drops ~53pp as engagement drops from 'very easy' to 'somewhat'; access/booking figures diverge between Accenture (41%) and Medical Economics interview (40%/56%)", "source": "Accenture / Medical Economics", "date": "report 2026-07-22, coverage 2026-09-17" },
-        { "topic": "clinic_network_management", "practice": "HealthPartners-Essentia Health merger: full-integration governance (one org/board) vs shared-services, acquired system keeps local branding during transition; 22 hospitals, 135+ clinics, ~45,000 employees combined", "source": "Chief Healthcare Executive / Becker's / Fierce Healthcare", "date": "2026-09-29 to 2026-10-01" },
-        { "topic": "clinic_network_management", "practice": "Minnesota AG opened formal 'public interest review' of the HealthPartners-Essentia merger before approval (pre-close stakeholder consultation model)", "source": "Minnesota Attorney General press release", "date": "2026-09-29" }
+        {
+          "topic": "operational_management",
+          "practice": "Explainable, fairness-constrained AI nurse scheduling (pre/post study, 671-bed Taiwan hospital, 156 nurses): explanation engagement correlated with satisfaction (r=0.456, p<.001)",
+          "source": "JMIR Nursing 2026;9:e94450",
+          "date": "accepted 2026-05-05 (exact publication date unconfirmed)"
+        },
+        {
+          "topic": "digital_ai_management",
+          "practice": "GE HealthCare CareIntellect for Operations: 72-hour AI capacity-forecasting SaaS app; first evaluation sites Duke Health and Queen's Health Systems",
+          "source": "GE HealthCare / Fierce Healthcare",
+          "date": "2026-09-15"
+        },
+        {
+          "topic": "digital_ai_management",
+          "practice": "MGMA Stat poll: technology ranks 3rd (21%) among complexity drivers through 2036, behind payment (35%) and workforce (25%)",
+          "source": "MGMA",
+          "date": "2026-09-29"
+        },
+        {
+          "topic": "financial_business_models",
+          "practice": "Hims & Hers Q2 2026 subscription economics: revenue +38%, subscribers to 2.89M, but gross margin fell 76%->64% on richer/costlier product mix",
+          "source": "Hims & Hers Health Inc. / beancount.io analysis",
+          "date": "results 2026-08-10, analysis 2026-09-26"
+        },
+        {
+          "topic": "hr_staff_management",
+          "practice": "Harris Poll 2026 Healthcare Workforce Barometer: employers underestimate flight risk (39% vs workers' own 59%); burnout (51%, +15pp YoY) cited by workers as top exit reason vs employers citing lack of advancement (47%)",
+          "source": "The Harris Poll / Chief Healthcare Executive",
+          "date": "2026-09-16"
+        },
+        {
+          "topic": "hr_staff_management",
+          "practice": "CHRO hiring surge in US health systems (>=25 appointments since Jan 2026, vs 11 in all of 2025); role mandate broadening, 1-year retention as success metric",
+          "source": "Becker's Hospital Review",
+          "date": "~2026-09-29/30 (exact date unconfirmed)"
+        },
+        {
+          "topic": "hr_staff_management",
+          "practice": "Four US health-system CHROs' 'nonnegotiable' 2026 workforce investments (frontline leader capability, $8.9M benefits reinvestment at Baystate, skill-based hiring at Freeman)",
+          "source": "Becker's Hospital Review",
+          "date": "~2026-09-25/29 (exact date unconfirmed)"
+        },
+        {
+          "topic": "patient_experience_marketing",
+          "practice": "Accenture 'uncertain middle' patient loyalty concept: likelihood to stay drops ~53pp as engagement drops from 'very easy' to 'somewhat'; access/booking figures diverge between Accenture (41%) and Medical Economics interview (40%/56%)",
+          "source": "Accenture / Medical Economics",
+          "date": "report 2026-07-22, coverage 2026-09-17"
+        },
+        {
+          "topic": "clinic_network_management",
+          "practice": "HealthPartners-Essentia Health merger: full-integration governance (one org/board) vs shared-services, acquired system keeps local branding during transition; 22 hospitals, 135+ clinics, ~45,000 employees combined",
+          "source": "Chief Healthcare Executive / Becker's / Fierce Healthcare",
+          "date": "2026-09-29 to 2026-10-01"
+        },
+        {
+          "topic": "clinic_network_management",
+          "practice": "Minnesota AG opened formal 'public interest review' of the HealthPartners-Essentia merger before approval (pre-close stakeholder consultation model)",
+          "source": "Minnesota Attorney General press release",
+          "date": "2026-09-29"
+        }
       ],
       "known_gaps": [
         "No dated back-office consolidation case study across differently-profiled clinics within one management company (FOURTH consecutive report with this gap) - recommended next step: targeted outreach/interviews with specific multi-brand operators instead of generic search",
@@ -181,18 +471,66 @@
         "clinic": "Clinique La Prairie",
         "location": "Montreux, Switzerland (plus urban Longevity Hubs: Madrid, Bangkok, Doha, Taipei, Dubai, Anji/China, Scottsdale/US)",
         "profile": "premium longevity / anti-aging medicine",
-        "angles_covered": ["unique_business_model (real estate / operating business separation, Beiersdorf sale-leaseback)", "unique_pjm (flagship intensive stay + supporting urban hub visits)"]
+        "angles_covered": [
+          "unique_business_model (real estate / operating business separation, Beiersdorf sale-leaseback)",
+          "unique_pjm (flagship intensive stay + supporting urban hub visits)"
+        ]
       },
       "practices_and_sources": [
-        { "topic": "digital_ai_management", "practice": "Deloitte: 85% of US healthcare IT leaders plan to increase agentic AI investment; only ~30% have scaled any function org-wide, 2% enterprise-wide", "source": "Deloitte / Becker's Hospital Review / Chief Healthcare Executive", "date": "2026-02-11/20" },
-        { "topic": "digital_ai_management", "practice": "Baylor Scott & White AI-driven revenue cycle management: +$20.6M revenue in 6 months, CMI improved 3.5%", "source": "Healthcare Finance News", "date": "unconfirmed exact date" },
-        { "topic": "quality_accreditation", "practice": "CARE Hospitals HITEC City (India) achieves JCI accreditation", "source": "The Hans India / Telangana Today", "date": "2026-10-13" },
-        { "topic": "quality_accreditation", "practice": "Kazakhstan ties national accreditation category to eligibility for long-term government healthcare procurement contracts (752 of eligible orgs accredited)", "source": "inbusiness.kz / Kazakhstan MOH", "date": "unconfirmed exact date" },
-        { "topic": "financial_business_models", "practice": "VIO Med Spa franchise scaling: 15+ new franchise agreements since start of 2026, ~64-65 locations across 20 states", "source": "MedEstheticsMag / Franchising.com", "date": "2026-07-13 / 2026-08-20" },
-        { "topic": "hr_staff_management", "practice": "McKinsey HR Monitor 2026: pay overtakes job security as top retention driver in healthcare workforce", "source": "McKinsey / Becker's Hospital Review", "date": "unconfirmed exact date" },
-        { "topic": "hr_staff_management", "practice": "Russia MOH Order No. 167n (05.03.2026) formalizes mandatory physician mentorship regulation; outcomes report due to government by 2026-11-01", "source": "ophthalmojournal.com (secondary reference)", "date": "2026-03-05" },
-        { "topic": "clinic_network_management", "practice": "ModMed / U.S. Orthopaedic Partners: unified EHR/PM/revenue-cycle platform across 55+ locations, ~30,000 staff-hours saved, <30-day revenue collection (first dated back-office standardization case at this scale found in 5 search cycles; still single-specialty, not a multi-profile holding)", "source": "ModMed / Business Wire", "date": "2026-06-04" },
-        { "topic": "clinic_network_management", "practice": "Mat' i Ditya (Russia) vertically integrated multi-format clinic group, Q1 2026 revenue +32% YoY, company-reported patient routing model across maternity/inpatient/outpatient formats", "source": "investmint.ru / mcclinics.ru (self-reported)", "date": "2026 Q1" }
+        {
+          "topic": "digital_ai_management",
+          "practice": "Deloitte: 85% of US healthcare IT leaders plan to increase agentic AI investment; only ~30% have scaled any function org-wide, 2% enterprise-wide",
+          "source": "Deloitte / Becker's Hospital Review / Chief Healthcare Executive",
+          "date": "2026-02-11/20"
+        },
+        {
+          "topic": "digital_ai_management",
+          "practice": "Baylor Scott & White AI-driven revenue cycle management: +$20.6M revenue in 6 months, CMI improved 3.5%",
+          "source": "Healthcare Finance News",
+          "date": "unconfirmed exact date"
+        },
+        {
+          "topic": "quality_accreditation",
+          "practice": "CARE Hospitals HITEC City (India) achieves JCI accreditation",
+          "source": "The Hans India / Telangana Today",
+          "date": "2026-10-13"
+        },
+        {
+          "topic": "quality_accreditation",
+          "practice": "Kazakhstan ties national accreditation category to eligibility for long-term government healthcare procurement contracts (752 of eligible orgs accredited)",
+          "source": "inbusiness.kz / Kazakhstan MOH",
+          "date": "unconfirmed exact date"
+        },
+        {
+          "topic": "financial_business_models",
+          "practice": "VIO Med Spa franchise scaling: 15+ new franchise agreements since start of 2026, ~64-65 locations across 20 states",
+          "source": "MedEstheticsMag / Franchising.com",
+          "date": "2026-07-13 / 2026-08-20"
+        },
+        {
+          "topic": "hr_staff_management",
+          "practice": "McKinsey HR Monitor 2026: pay overtakes job security as top retention driver in healthcare workforce",
+          "source": "McKinsey / Becker's Hospital Review",
+          "date": "unconfirmed exact date"
+        },
+        {
+          "topic": "hr_staff_management",
+          "practice": "Russia MOH Order No. 167n (05.03.2026) formalizes mandatory physician mentorship regulation; outcomes report due to government by 2026-11-01",
+          "source": "ophthalmojournal.com (secondary reference)",
+          "date": "2026-03-05"
+        },
+        {
+          "topic": "clinic_network_management",
+          "practice": "ModMed / U.S. Orthopaedic Partners: unified EHR/PM/revenue-cycle platform across 55+ locations, ~30,000 staff-hours saved, <30-day revenue collection (first dated back-office standardization case at this scale found in 5 search cycles; still single-specialty, not a multi-profile holding)",
+          "source": "ModMed / Business Wire",
+          "date": "2026-06-04"
+        },
+        {
+          "topic": "clinic_network_management",
+          "practice": "Mat' i Ditya (Russia) vertically integrated multi-format clinic group, Q1 2026 revenue +32% YoY, company-reported patient routing model across maternity/inpatient/outpatient formats",
+          "source": "investmint.ru / mcclinics.ru (self-reported)",
+          "date": "2026 Q1"
+        }
       ],
       "known_gaps": [
         "Still no direct case of back-office/process standardization across DIFFERENTLY-PROFILED clinics within one management company (fifth consecutive cycle) - ModMed/USOP partially analogous but single-specialty",
@@ -227,24 +565,103 @@
         "clinic": "Shouldice Hospital",
         "location": "Thornhill, Ontario, Canada",
         "profile": "single-specialty private surgical hospital (hernia repair only)",
-        "angles_covered": ["unique_service (focused-factory single-procedure model, proprietary technique)", "unique_pjm (walking to OR, early ambulation, communal recovery)", "marketing (alumni reunion / referral loyalty - current status unconfirmed)"]
+        "angles_covered": [
+          "unique_service (focused-factory single-procedure model, proprietary technique)",
+          "unique_pjm (walking to OR, early ambulation, communal recovery)",
+          "marketing (alumni reunion / referral loyalty - current status unconfirmed)"
+        ]
       },
       "practices_and_sources": [
-        { "topic": "operational_management", "practice": "Providence AI surgical-scheduling platform cut unused/unreleased OR block time by 30% (background case, date unconfirmed)", "source": "Becker's Hospital Review", "date": "unconfirmed" },
-        { "topic": "operational_management", "practice": "Boston Children's Hospital neurosurgery ops changes: +12% visit volume, -26% cancellations (background case, date unconfirmed)", "source": "Becker's Hospital Review", "date": "unconfirmed" },
-        { "topic": "digital_ai_management", "practice": "HFMA poll: 63% of orgs adopted AI in RCM but only 15% of adopters report positive ROI", "source": "HFMA", "date": "2026 (exact date unconfirmed)" },
-        { "topic": "digital_ai_management", "practice": "Peterson Health Technology Institute: AI lowers org-level admin costs but not system-level healthcare costs", "source": "Peterson Health Technology Institute", "date": "2026-08-17" },
-        { "topic": "digital_ai_management", "practice": "University Hospitals AI virtual assistant across 150 hospitals/clinics contact center (2.2M calls/yr)", "source": "Becker's Hospital Review", "date": "unconfirmed" },
-        { "topic": "digital_ai_management", "practice": "Gillette Children's AI scheduling/pre-visit registration rollout across 11 multispecialty clinics", "source": "Becker's Hospital Review", "date": "unconfirmed" },
-        { "topic": "quality_accreditation", "practice": "Joint Commission 'Accreditation 360: The New Standard' cuts hospital standards from 1551 to 774, launches Continuous Engagement model", "source": "McDermott Will & Emery / Hall Render / Dinsmore (secondary coverage)", "date": "effective 2026-01-01" },
-        { "topic": "financial_business_models", "practice": "CMS TEAM bundled-payment model becomes mandatory for ~740 US hospitals (first mandatory bundling program in 15 years)", "source": "Healthcare finance trade coverage", "date": "effective 2026-01-01" },
-        { "topic": "financial_business_models", "practice": "MD Medical Group H1 2026 IFRS: revenue +28.8% YoY, outpatient visits +71.2%, growth attributed largely to consolidation of acquired clinics", "source": "MD Medical Group IFRS filings / investmint.ru / mcclinics.ru", "date": "published 2026-08-28" },
-        { "topic": "hr_staff_management", "practice": "National physician survey (n=5741): 39.1% high moral distress, 75.1% of those report burnout vs 30.7% of low-distress group", "source": "JAMA Network Open (Tutty et al.) / Healio", "date": "2026-04-20 (coverage)" },
-        { "topic": "hr_staff_management", "practice": "Stanford-led qualitative study: individual resilience-training programs can worsen moral injury; recommend peer-support/psychological safety structures instead", "source": "JAMA Network Open / HealthExec", "date": "2026-06-03" },
-        { "topic": "clinic_network_management", "practice": "MD Medical Group acquires 'Zdravitsa' ambulatory network (Novosibirsk) for 900M RUB; local brand retained, back-office consolidation from June 2026, patient routing to group's specialty hospitals", "source": "Alfa-Bank analytics / investfuture.ru / pharmvestnik.ru", "date": "2026-06-18" },
-        { "topic": "clinic_network_management", "practice": "Healthcare PE shifting from financial engineering to operational execution; deal volume down 23.3% YoY in Q1 2026; compliance/process quality now central to due diligence", "source": "Riveron ('2026 Will Be a Reckoning') / HPE Miami 2026 coverage", "date": "2026 (exact date unconfirmed)" },
-        { "topic": "global_benchmarks", "practice": "Cleveland Clinic Employer Solutions Program: $55M cumulative employer savings over 15 years, expanded to 16M covered workers/dependents nationwide", "source": "Cleveland Clinic newsroom / Chief Healthcare Executive / Becker's", "date": "2025-10-14 (15th-anniversary coverage)" },
-        { "topic": "global_benchmarks", "practice": "Turkey overtakes Thailand as top medical-tourism destination; UAE ranks 9th; Singapore private hospital sector served 646K foreign patients (2024), revenue forecast to S$8.3B by 2031", "source": "SeasiaStats / industry market-research (unverified secondary figures)", "date": "2026-10 (ranking update)" }
+        {
+          "topic": "operational_management",
+          "practice": "Providence AI surgical-scheduling platform cut unused/unreleased OR block time by 30% (background case, date unconfirmed)",
+          "source": "Becker's Hospital Review",
+          "date": "unconfirmed"
+        },
+        {
+          "topic": "operational_management",
+          "practice": "Boston Children's Hospital neurosurgery ops changes: +12% visit volume, -26% cancellations (background case, date unconfirmed)",
+          "source": "Becker's Hospital Review",
+          "date": "unconfirmed"
+        },
+        {
+          "topic": "digital_ai_management",
+          "practice": "HFMA poll: 63% of orgs adopted AI in RCM but only 15% of adopters report positive ROI",
+          "source": "HFMA",
+          "date": "2026 (exact date unconfirmed)"
+        },
+        {
+          "topic": "digital_ai_management",
+          "practice": "Peterson Health Technology Institute: AI lowers org-level admin costs but not system-level healthcare costs",
+          "source": "Peterson Health Technology Institute",
+          "date": "2026-08-17"
+        },
+        {
+          "topic": "digital_ai_management",
+          "practice": "University Hospitals AI virtual assistant across 150 hospitals/clinics contact center (2.2M calls/yr)",
+          "source": "Becker's Hospital Review",
+          "date": "unconfirmed"
+        },
+        {
+          "topic": "digital_ai_management",
+          "practice": "Gillette Children's AI scheduling/pre-visit registration rollout across 11 multispecialty clinics",
+          "source": "Becker's Hospital Review",
+          "date": "unconfirmed"
+        },
+        {
+          "topic": "quality_accreditation",
+          "practice": "Joint Commission 'Accreditation 360: The New Standard' cuts hospital standards from 1551 to 774, launches Continuous Engagement model",
+          "source": "McDermott Will & Emery / Hall Render / Dinsmore (secondary coverage)",
+          "date": "effective 2026-01-01"
+        },
+        {
+          "topic": "financial_business_models",
+          "practice": "CMS TEAM bundled-payment model becomes mandatory for ~740 US hospitals (first mandatory bundling program in 15 years)",
+          "source": "Healthcare finance trade coverage",
+          "date": "effective 2026-01-01"
+        },
+        {
+          "topic": "financial_business_models",
+          "practice": "MD Medical Group H1 2026 IFRS: revenue +28.8% YoY, outpatient visits +71.2%, growth attributed largely to consolidation of acquired clinics",
+          "source": "MD Medical Group IFRS filings / investmint.ru / mcclinics.ru",
+          "date": "published 2026-08-28"
+        },
+        {
+          "topic": "hr_staff_management",
+          "practice": "National physician survey (n=5741): 39.1% high moral distress, 75.1% of those report burnout vs 30.7% of low-distress group",
+          "source": "JAMA Network Open (Tutty et al.) / Healio",
+          "date": "2026-04-20 (coverage)"
+        },
+        {
+          "topic": "hr_staff_management",
+          "practice": "Stanford-led qualitative study: individual resilience-training programs can worsen moral injury; recommend peer-support/psychological safety structures instead",
+          "source": "JAMA Network Open / HealthExec",
+          "date": "2026-06-03"
+        },
+        {
+          "topic": "clinic_network_management",
+          "practice": "MD Medical Group acquires 'Zdravitsa' ambulatory network (Novosibirsk) for 900M RUB; local brand retained, back-office consolidation from June 2026, patient routing to group's specialty hospitals",
+          "source": "Alfa-Bank analytics / investfuture.ru / pharmvestnik.ru",
+          "date": "2026-06-18"
+        },
+        {
+          "topic": "clinic_network_management",
+          "practice": "Healthcare PE shifting from financial engineering to operational execution; deal volume down 23.3% YoY in Q1 2026; compliance/process quality now central to due diligence",
+          "source": "Riveron ('2026 Will Be a Reckoning') / HPE Miami 2026 coverage",
+          "date": "2026 (exact date unconfirmed)"
+        },
+        {
+          "topic": "global_benchmarks",
+          "practice": "Cleveland Clinic Employer Solutions Program: $55M cumulative employer savings over 15 years, expanded to 16M covered workers/dependents nationwide",
+          "source": "Cleveland Clinic newsroom / Chief Healthcare Executive / Becker's",
+          "date": "2025-10-14 (15th-anniversary coverage)"
+        },
+        {
+          "topic": "global_benchmarks",
+          "practice": "Turkey overtakes Thailand as top medical-tourism destination; UAE ranks 9th; Singapore private hospital sector served 646K foreign patients (2024), revenue forecast to S$8.3B by 2031",
+          "source": "SeasiaStats / industry market-research (unverified secondary figures)",
+          "date": "2026-10 (ranking update)"
+        }
       ],
       "known_gaps": [
         "Still no direct case of back-office/process standardization across DIFFERENTLY-PROFILED clinics within one management company (sixth consecutive cycle)",
@@ -279,29 +696,132 @@
         "clinic": "Surgery Center of Oklahoma",
         "location": "Oklahoma City, USA",
         "profile": "multi-specialty private ambulatory surgery center (cash-pay, price-transparency business model)",
-        "angles_covered": ["unusual_business_process (cash-pay, published all-inclusive pricing, no insurance middlemen)", "unique_pjm_and_marketing (out-of-state/employer self-funded patient acquisition driven by public price list, organic press coverage instead of paid marketing)"]
+        "angles_covered": [
+          "unusual_business_process (cash-pay, published all-inclusive pricing, no insurance middlemen)",
+          "unique_pjm_and_marketing (out-of-state/employer self-funded patient acquisition driven by public price list, organic press coverage instead of paid marketing)"
+        ]
       },
       "practices_and_sources": [
-        { "topic": "operational_management", "practice": "MGMA Stat: median new-patient third-available-appointment wait grew from 9.5 to 13.5 days; 28% of US medical groups report longer new-patient waits YoY", "source": "MGMA Stat / Medical Economics", "date": "2026-09-15 (background, out of strict window)" },
-        { "topic": "operational_management", "practice": "Simplified 'vertical patient streaming' triage protocol cut average ED time by 11 minutes with no added beds/staff and no rise in 72-hour return visits", "source": "INFORMS / Management Science", "date": "2026-07-28 (background, out of strict window)" },
-        { "topic": "digital_ai_management", "practice": "MEDICA 2026 and MEDICA ECON FORUM by TK center hospital management digitalization and financial sustainability; ~€4B digitalization funding gap in German hospitals flagged", "source": "medica-tradefair.com / Tagesspiegel Background", "date": "2026-11-16/19" },
-        { "topic": "digital_ai_management", "practice": "Russian private-clinic industry events (Dni MedRocket, Business&IT Day: Medicine Pharma) focus on clinic digitalization and process automation", "source": "callibri.ru / expomap.ru / workspace.ru", "date": "2026-11-19/21" },
-        { "topic": "digital_ai_management", "practice": "Fragmented MIS/CRM ('system zoo') causes double-bookings in Russian private clinics; two-tier MIS+CRM architecture with auto-waitlist cited to raise front-desk throughput by 30% (13-branch network case, figures unverified)", "source": "workspace.ru", "date": "undated 2026 (unconfirmed)" },
-        { "topic": "quality_accreditation", "practice": "ACS NSQIP recognized 77 of 594 participating hospitals (~10%) as 'meritorious' for surgical outcomes", "source": "American College of Surgeons (facs.org)", "date": "2026-10-28 (digest 2026-11-03)" },
-        { "topic": "quality_accreditation", "practice": "Leapfrog Group restored full Hospital Safety Grades cycle this fall after a spring 2026 legal dispute left ~450 hospitals ungraded", "source": "Leapfrog Group / hospitalsafetygrade.org", "date": "2026-11-09" },
-        { "topic": "quality_accreditation", "practice": "Health Affairs study: hospital/insurer scale-driven administrative savings do not consistently translate into lower costs for healthcare purchasers", "source": "Health Affairs (Buxbaum & Ryan), DOI 10.1377/hlthaff.2026.00279", "date": "2026-11-02" },
-        { "topic": "financial_business_models", "practice": "Parkview Health acquires Ovation Healthcare, a shared-services provider (finance, RCM, IT, leadership consulting) for 500+ legally independent hospitals that keep their own brand/board", "source": "Parkview Health press release / Becker's Hospital Review / Fierce Healthcare", "date": "2026-11-09" },
-        { "topic": "financial_business_models", "practice": "Bon Secours Mercy Health (via HealthSpan Partners) acquires ASC chain Surgery Partners for $5.7B, with Bain Capital rolling over ~39% equity stake", "source": "STAT News / Becker's ASC Review / Fierce Healthcare", "date": "2026-10-26" },
-        { "topic": "financial_business_models", "practice": "Ardent Health acquires Boone Health for $47M (smaller-scale nonprofit-to-for-profit consolidation pattern)", "source": "Becker's Hospital Review", "date": "2026-11-12" },
-        { "topic": "hr_staff_management", "practice": "Bain & Company 'US Front Line of Healthcare 2026': physician eNPS collapsed from 33 (2024) to 6 (2026); respect/dignity, not burnout, now top attrition driver; 88-point eNPS gap for physicians engaged in decision-making; 25% considering switching employers", "source": "Bain & Company", "date": "2026-11-16" },
-        { "topic": "hr_staff_management", "practice": "Russia MOH Order No. 167n mandatory-mentorship outcomes report (due 2026-11-01) still not found published in open sources as of 2026-11-20", "source": "government.ru / nacmedpalata.ru (status check, no publication found)", "date": "deadline 2026-11-01, not found as of 2026-11-20" },
-        { "topic": "hr_staff_management", "practice": "Aktion Meditsina/Vrachi RF survey (via Kommersant): 74% of 597 Russian physicians willing to mentor, but only 18% unconditionally; 39% condition it on 20-50% pay uplift; 26% unwilling", "source": "Kommersant", "date": "undated (unconfirmed)" },
-        { "topic": "patient_experience_marketing", "practice": "Named physician (not clinic brand) cited as primary booking driver for 40.2% of patients; lead cost up ~10% amid VAT increase to 22%", "source": "sostav.ru", "date": "2026-11-03 (headline only, full text unverified)" },
-        { "topic": "clinic_network_management", "practice": "Parkview Health/Ovation Healthcare shared-services model (see financial_business_models) is the closest-yet structural analogue to a management company running back-office for differently-branded, operationally autonomous clinics", "source": "Parkview Health / Becker's Hospital Review", "date": "2026-11-09" },
-        { "topic": "clinic_network_management", "practice": "EMC holding (YUMG) merges with St. Petersburg women's-health/maternity network Skandinaviya/Ava-Peter; cross-network executive rotation (ex-Mat' i Ditya leader installed to head Skandinaviya); H1 2026 revenue ~EUR198M (+~50% YoY, mostly from consolidation)", "source": "dp.ru / marketpower.pro", "date": "announced 2025-12-30, consolidation from 2026-07 (background, out of strict window)" },
-        { "topic": "clinic_network_management", "practice": "Providence Health operational turnaround playbook (CEO Erik Wexler): fewer subsidiaries, cutting underused service lines, reduced agency-labor reliance, limiting concurrent initiatives; turned multi-year losses into positive operating margin", "source": "Becker's Hospital Review", "date": "background, exact date unconfirmed (~late 2025/early 2026)" },
-        { "topic": "global_benchmarks", "practice": "Providence CEO Erik Wexler: operational improvements should start from frontline staff input rather than top-down C-suite mandates", "source": "Chief Healthcare Executive", "date": "2026-11-09" },
-        { "topic": "global_benchmarks", "practice": "Cleveland Clinic '10 and 5' growth philosophy plus April 2026 Luminai partnership automating referral management across 23 hospitals", "source": "Becker's Hospital Review", "date": "2026-04 (background, out of strict window)" }
+        {
+          "topic": "operational_management",
+          "practice": "MGMA Stat: median new-patient third-available-appointment wait grew from 9.5 to 13.5 days; 28% of US medical groups report longer new-patient waits YoY",
+          "source": "MGMA Stat / Medical Economics",
+          "date": "2026-09-15 (background, out of strict window)"
+        },
+        {
+          "topic": "operational_management",
+          "practice": "Simplified 'vertical patient streaming' triage protocol cut average ED time by 11 minutes with no added beds/staff and no rise in 72-hour return visits",
+          "source": "INFORMS / Management Science",
+          "date": "2026-07-28 (background, out of strict window)"
+        },
+        {
+          "topic": "digital_ai_management",
+          "practice": "MEDICA 2026 and MEDICA ECON FORUM by TK center hospital management digitalization and financial sustainability; ~€4B digitalization funding gap in German hospitals flagged",
+          "source": "medica-tradefair.com / Tagesspiegel Background",
+          "date": "2026-11-16/19"
+        },
+        {
+          "topic": "digital_ai_management",
+          "practice": "Russian private-clinic industry events (Dni MedRocket, Business&IT Day: Medicine Pharma) focus on clinic digitalization and process automation",
+          "source": "callibri.ru / expomap.ru / workspace.ru",
+          "date": "2026-11-19/21"
+        },
+        {
+          "topic": "digital_ai_management",
+          "practice": "Fragmented MIS/CRM ('system zoo') causes double-bookings in Russian private clinics; two-tier MIS+CRM architecture with auto-waitlist cited to raise front-desk throughput by 30% (13-branch network case, figures unverified)",
+          "source": "workspace.ru",
+          "date": "undated 2026 (unconfirmed)"
+        },
+        {
+          "topic": "quality_accreditation",
+          "practice": "ACS NSQIP recognized 77 of 594 participating hospitals (~10%) as 'meritorious' for surgical outcomes",
+          "source": "American College of Surgeons (facs.org)",
+          "date": "2026-10-28 (digest 2026-11-03)"
+        },
+        {
+          "topic": "quality_accreditation",
+          "practice": "Leapfrog Group restored full Hospital Safety Grades cycle this fall after a spring 2026 legal dispute left ~450 hospitals ungraded",
+          "source": "Leapfrog Group / hospitalsafetygrade.org",
+          "date": "2026-11-09"
+        },
+        {
+          "topic": "quality_accreditation",
+          "practice": "Health Affairs study: hospital/insurer scale-driven administrative savings do not consistently translate into lower costs for healthcare purchasers",
+          "source": "Health Affairs (Buxbaum & Ryan), DOI 10.1377/hlthaff.2026.00279",
+          "date": "2026-11-02"
+        },
+        {
+          "topic": "financial_business_models",
+          "practice": "Parkview Health acquires Ovation Healthcare, a shared-services provider (finance, RCM, IT, leadership consulting) for 500+ legally independent hospitals that keep their own brand/board",
+          "source": "Parkview Health press release / Becker's Hospital Review / Fierce Healthcare",
+          "date": "2026-11-09"
+        },
+        {
+          "topic": "financial_business_models",
+          "practice": "Bon Secours Mercy Health (via HealthSpan Partners) acquires ASC chain Surgery Partners for $5.7B, with Bain Capital rolling over ~39% equity stake",
+          "source": "STAT News / Becker's ASC Review / Fierce Healthcare",
+          "date": "2026-10-26"
+        },
+        {
+          "topic": "financial_business_models",
+          "practice": "Ardent Health acquires Boone Health for $47M (smaller-scale nonprofit-to-for-profit consolidation pattern)",
+          "source": "Becker's Hospital Review",
+          "date": "2026-11-12"
+        },
+        {
+          "topic": "hr_staff_management",
+          "practice": "Bain & Company 'US Front Line of Healthcare 2026': physician eNPS collapsed from 33 (2024) to 6 (2026); respect/dignity, not burnout, now top attrition driver; 88-point eNPS gap for physicians engaged in decision-making; 25% considering switching employers",
+          "source": "Bain & Company",
+          "date": "2026-11-16"
+        },
+        {
+          "topic": "hr_staff_management",
+          "practice": "Russia MOH Order No. 167n mandatory-mentorship outcomes report (due 2026-11-01) still not found published in open sources as of 2026-11-20",
+          "source": "government.ru / nacmedpalata.ru (status check, no publication found)",
+          "date": "deadline 2026-11-01, not found as of 2026-11-20"
+        },
+        {
+          "topic": "hr_staff_management",
+          "practice": "Aktion Meditsina/Vrachi RF survey (via Kommersant): 74% of 597 Russian physicians willing to mentor, but only 18% unconditionally; 39% condition it on 20-50% pay uplift; 26% unwilling",
+          "source": "Kommersant",
+          "date": "undated (unconfirmed)"
+        },
+        {
+          "topic": "patient_experience_marketing",
+          "practice": "Named physician (not clinic brand) cited as primary booking driver for 40.2% of patients; lead cost up ~10% amid VAT increase to 22%",
+          "source": "sostav.ru",
+          "date": "2026-11-03 (headline only, full text unverified)"
+        },
+        {
+          "topic": "clinic_network_management",
+          "practice": "Parkview Health/Ovation Healthcare shared-services model (see financial_business_models) is the closest-yet structural analogue to a management company running back-office for differently-branded, operationally autonomous clinics",
+          "source": "Parkview Health / Becker's Hospital Review",
+          "date": "2026-11-09"
+        },
+        {
+          "topic": "clinic_network_management",
+          "practice": "EMC holding (YUMG) merges with St. Petersburg women's-health/maternity network Skandinaviya/Ava-Peter; cross-network executive rotation (ex-Mat' i Ditya leader installed to head Skandinaviya); H1 2026 revenue ~EUR198M (+~50% YoY, mostly from consolidation)",
+          "source": "dp.ru / marketpower.pro",
+          "date": "announced 2025-12-30, consolidation from 2026-07 (background, out of strict window)"
+        },
+        {
+          "topic": "clinic_network_management",
+          "practice": "Providence Health operational turnaround playbook (CEO Erik Wexler): fewer subsidiaries, cutting underused service lines, reduced agency-labor reliance, limiting concurrent initiatives; turned multi-year losses into positive operating margin",
+          "source": "Becker's Hospital Review",
+          "date": "background, exact date unconfirmed (~late 2025/early 2026)"
+        },
+        {
+          "topic": "global_benchmarks",
+          "practice": "Providence CEO Erik Wexler: operational improvements should start from frontline staff input rather than top-down C-suite mandates",
+          "source": "Chief Healthcare Executive",
+          "date": "2026-11-09"
+        },
+        {
+          "topic": "global_benchmarks",
+          "practice": "Cleveland Clinic '10 and 5' growth philosophy plus April 2026 Luminai partnership automating referral management across 23 hospitals",
+          "source": "Becker's Hospital Review",
+          "date": "2026-04 (background, out of strict window)"
+        }
       ],
       "known_gaps": [
         "Parkview/Ovation and YUMG/Skandinaviya are the best-yet analogues found for multi-profile back-office standardization under one management company, but both are large hospital systems/holdings, not small private clinics - the small-clinic-scale version of this gap remains open (seventh consecutive cycle tracking it)",
@@ -327,10 +847,7 @@
         "clinic_network_management",
         "global_benchmarks"
       ],
-      "topics_thin_this_cycle": [
-        "operational_management",
-        "quality_accreditation"
-      ],
+      "topics_thin_this_cycle": [],
       "clinic_spotlight": {
         "clinic": "Aravind Eye Care System",
         "location": "India (main campus Madurai, Tamil Nadu; multi-site network incl. outreach vision centres and screening camps)",
@@ -341,36 +858,212 @@
         ]
       },
       "practices_and_sources": [
-        { "topic": "operational_management", "practice": "symplr Time and Scheduling: AI-assisted shift scheduling/timekeeping for hospitals, manager approves AI recommendations; more AI features planned 2027", "source": "hitconsultant.net / webull.com", "date": "2026-10-26 (background, out of strict window)" },
-        { "topic": "operational_management", "practice": "UnityAI AI staffing platform for outpatient clinics adjusts staffing levels to predicted patient flow", "source": "Becker's ASC Review (via search aggregation, date unconfirmed)", "date": "2026 (date unconfirmed)" },
-        { "topic": "operational_management", "practice": "Lean Six Sigma pilot: rooming patients first and pushing admin/paperwork to end of visit cut perceived wait with no added staff/space", "source": "American Journal of Managed Care", "date": "2021 (background, first appearance in this series)" },
-        { "topic": "digital_ai_management", "practice": "Framework for AI in patient communication: automate repeatable admin tasks (reminders, confirmations), escalate ambiguous/emotionally sensitive interactions to humans", "source": "Healthcare IT Today (guest article)", "date": "2026-11-24" },
-        { "topic": "digital_ai_management", "practice": "Healthcare CRM evolving into unified patient-engagement hubs combining admin, clinical and consumer-facing processes; AI-driven segmentation and predictive outreach", "source": "ISG Research", "date": "2026 (exact date unconfirmed)" },
-        { "topic": "digital_ai_management", "practice": "Preprint: AI-enabled CRM across 4 large implementations supported improvements in affordability, adherence, access (small/early-stage evidence)", "source": "JMIR Medical Informatics preprint", "date": "2026" },
-        { "topic": "digital_ai_management", "practice": "RU market: ~46% of medical organizations plan active digital investment in 2026, but ~70% of automation targets regulatory-compliance processes rather than efficiency; no-show rate up to 20% addressed via CRM trigger messaging", "source": "Kommersant / workspace.ru", "date": "2026 (exact dates unconfirmed)" },
-        { "topic": "quality_accreditation", "practice": "Joint Commission accreditation overhaul: standards cut from 1551 to 774, consolidated into 14 National Performance Goals replacing National Patient Safety Goals; cannot waive CMS Conditions of Participation", "source": "FierceHealthcare / AHA News / Becker's Hospital Review", "date": "announced 2025-06-30, rollout continuing into 2026 (background, first appearance in this series)" },
-        { "topic": "quality_accreditation", "practice": "SE Asia private hospitals increasingly hold dual/triple accreditation (JCI + ACHS) as a marketing asset, not just compliance; Thailand has 62 JCI-accredited hospitals (2024-25), most in the region", "source": "ITIJ / usasean.org", "date": "2026" },
-        { "topic": "quality_accreditation", "practice": "JCI Ambulatory Care Accreditation 4th edition (current as of 2019-07-01) explicitly covers ambulatory surgery, fertility, and cosmetic surgery centers - no newer edition found", "source": "jointcommissioninternational.org", "date": "standard dated 2019, checked 2026" },
-        { "topic": "financial_business_models", "practice": "Concierge/membership medicine shifting to 'small panel + paid add-on services' to raise revenue per member without expanding panel size", "source": "Baker Donelson, State of Concierge and Consumer Medicine 2026", "date": "2026" },
-        { "topic": "financial_business_models", "practice": "Market pricing snapshot: membership tiers from $35/month (TRT) to $20,000/year (premium concierge); most longevity-clinic offers cluster well below the top tier", "source": "Pabau", "date": "checked 2026-11-13" },
-        { "topic": "financial_business_models", "practice": "Value-based care can sustain both large physician groups and small private practices, but administrative complexity remains a major adoption barrier", "source": "American Medical Association", "date": "2025-07 (background, first appearance in this series)" },
-        { "topic": "hr_staff_management", "practice": "AAPPR survey of 158 recruiters: only 39% have a formal physician retention strategy; mentorship appears in 55% of formal strategies but is offered informally by 61% of orgs; lack of mentorship cited by only 9% as a reason for leaving vs. compensation (39%) and work-life balance (34%)", "source": "AAPPR (via ama-assn.org)", "date": "2026" },
-        { "topic": "hr_staff_management", "practice": "WHO Global Code of Practice on the International Recruitment of Health Personnel, 2nd edition: scope extended to care/support workers, addresses health-emergency recruitment, encourages source/destination country co-investment partnerships", "source": "WHO", "date": "2026-11" },
-        { "topic": "patient_experience_marketing", "practice": "Ease of navigation/booking cited as the top reason patients switch healthcare providers - operational friction rivals clinical quality as a loyalty driver", "source": "Accenture, Health Provider Loyalty report", "date": "undated (background)" },
-        { "topic": "patient_experience_marketing", "practice": "NPS vs. satisfaction: satisfaction and loyalty are distinct constructs; Ascension Health adopted NPS in 2006 as its core patient-experience metric after satisfaction surveys failed to predict loyalty", "source": "Bain & Company / Healthcare Finance News", "date": "2006 case, cited 2026 (first appearance in this series)" },
-        { "topic": "clinic_network_management", "practice": "Private equity continues building multi-site platforms from fragmented specialty practices in urology, ophthalmology, behavioral health, and aesthetics/med spa", "source": "Dykema industry survey", "date": "2026" },
-        { "topic": "clinic_network_management", "practice": "H1 2026 healthcare M&A market more selective: strategic capability acquisitions replacing broad consolidation; PE activity down; 56 hospital/health-system deals through Q3 2026 already exceed all of 2025", "source": "KPMG / Kaufman Hall (via MarketScale)", "date": "2026-11-27" },
-        { "topic": "clinic_network_management", "practice": "Post-merger integration risk: payer re-enrollment after a tax-ID change is a hard-deadline item that is often underweighted in deal planning; back-office/systems integration determines consolidation success more than the deal itself", "source": "MarketScale / PwC", "date": "2026-11-27 / 2026-10 (PwC background)" },
-        { "topic": "global_benchmarks", "practice": "SE Asia medical-tourism hubs: Thailand holds ~half of APAC medical tourism volume; many private hospitals run dedicated multilingual international-patient departments; Singapore positions on premium price for top clinical standards", "source": "Risk Advisory / ITIJ / Nation Thailand", "date": "2026" },
-        { "topic": "global_benchmarks", "practice": "World Healthcare Week/WHX (rebranded Arab Health), Dubai, 25-29 Jan 2027, adds Pharma, Biotech, Longevity and Wellness as new industry tracks; 4,200+ exhibitors, 90,000+ attendees from 195+ countries claimed by organizers", "source": "World Healthcare Week/WHX organizers", "date": "2026 (event date 2027-01)" },
-        { "topic": "global_benchmarks", "practice": "Solo/small practices (2-10 physicians) make up 99% of US office-based physician practices; large systems can influence them via shared information, resources and protocols - a 'hub + small-practice network' structure is institutionally recognized as viable", "source": "National Academies workshop summary", "date": "background, exact date unconfirmed" }
+        {
+          "topic": "operational_management",
+          "practice": "symplr Time and Scheduling: AI-assisted shift scheduling/timekeeping for hospitals, manager approves AI recommendations; more AI features planned 2027",
+          "source": "hitconsultant.net / webull.com",
+          "date": "2026-10-26 (background, out of strict window)"
+        },
+        {
+          "topic": "operational_management",
+          "practice": "UnityAI AI staffing platform for outpatient clinics adjusts staffing levels to predicted patient flow",
+          "source": "Becker's ASC Review (via search aggregation, date unconfirmed)",
+          "date": "2026 (date unconfirmed)"
+        },
+        {
+          "topic": "operational_management",
+          "practice": "Lean Six Sigma pilot: rooming patients first and pushing admin/paperwork to end of visit cut perceived wait with no added staff/space",
+          "source": "American Journal of Managed Care",
+          "date": "2021 (background, first appearance in this series)"
+        },
+        {
+          "topic": "digital_ai_management",
+          "practice": "Framework for AI in patient communication: automate repeatable admin tasks (reminders, confirmations), escalate ambiguous/emotionally sensitive interactions to humans",
+          "source": "Healthcare IT Today (guest article)",
+          "date": "2026-11-24"
+        },
+        {
+          "topic": "digital_ai_management",
+          "practice": "Healthcare CRM evolving into unified patient-engagement hubs combining admin, clinical and consumer-facing processes; AI-driven segmentation and predictive outreach",
+          "source": "ISG Research",
+          "date": "2026 (exact date unconfirmed)"
+        },
+        {
+          "topic": "digital_ai_management",
+          "practice": "Preprint: AI-enabled CRM across 4 large implementations supported improvements in affordability, adherence, access (small/early-stage evidence)",
+          "source": "JMIR Medical Informatics preprint",
+          "date": "2026"
+        },
+        {
+          "topic": "digital_ai_management",
+          "practice": "RU market: ~46% of medical organizations plan active digital investment in 2026, but ~70% of automation targets regulatory-compliance processes rather than efficiency; no-show rate up to 20% addressed via CRM trigger messaging",
+          "source": "Kommersant / workspace.ru",
+          "date": "2026 (exact dates unconfirmed)"
+        },
+        {
+          "topic": "quality_accreditation",
+          "practice": "Joint Commission accreditation overhaul: standards cut from 1551 to 774, consolidated into 14 National Performance Goals replacing National Patient Safety Goals; cannot waive CMS Conditions of Participation",
+          "source": "FierceHealthcare / AHA News / Becker's Hospital Review",
+          "date": "announced 2025-06-30, rollout continuing into 2026 (background, first appearance in this series)"
+        },
+        {
+          "topic": "quality_accreditation",
+          "practice": "SE Asia private hospitals increasingly hold dual/triple accreditation (JCI + ACHS) as a marketing asset, not just compliance; Thailand has 62 JCI-accredited hospitals (2024-25), most in the region",
+          "source": "ITIJ / usasean.org",
+          "date": "2026"
+        },
+        {
+          "topic": "quality_accreditation",
+          "practice": "JCI Ambulatory Care Accreditation 4th edition (current as of 2019-07-01) explicitly covers ambulatory surgery, fertility, and cosmetic surgery centers - no newer edition found",
+          "source": "jointcommissioninternational.org",
+          "date": "standard dated 2019, checked 2026"
+        },
+        {
+          "topic": "financial_business_models",
+          "practice": "Concierge/membership medicine shifting to 'small panel + paid add-on services' to raise revenue per member without expanding panel size",
+          "source": "Baker Donelson, State of Concierge and Consumer Medicine 2026",
+          "date": "2026"
+        },
+        {
+          "topic": "financial_business_models",
+          "practice": "Market pricing snapshot: membership tiers from $35/month (TRT) to $20,000/year (premium concierge); most longevity-clinic offers cluster well below the top tier",
+          "source": "Pabau",
+          "date": "checked 2026-11-13"
+        },
+        {
+          "topic": "financial_business_models",
+          "practice": "Value-based care can sustain both large physician groups and small private practices, but administrative complexity remains a major adoption barrier",
+          "source": "American Medical Association",
+          "date": "2025-07 (background, first appearance in this series)"
+        },
+        {
+          "topic": "hr_staff_management",
+          "practice": "AAPPR survey of 158 recruiters: only 39% have a formal physician retention strategy; mentorship appears in 55% of formal strategies but is offered informally by 61% of orgs; lack of mentorship cited by only 9% as a reason for leaving vs. compensation (39%) and work-life balance (34%)",
+          "source": "AAPPR (via ama-assn.org)",
+          "date": "2026"
+        },
+        {
+          "topic": "hr_staff_management",
+          "practice": "WHO Global Code of Practice on the International Recruitment of Health Personnel, 2nd edition: scope extended to care/support workers, addresses health-emergency recruitment, encourages source/destination country co-investment partnerships",
+          "source": "WHO",
+          "date": "2026-11"
+        },
+        {
+          "topic": "patient_experience_marketing",
+          "practice": "Ease of navigation/booking cited as the top reason patients switch healthcare providers - operational friction rivals clinical quality as a loyalty driver",
+          "source": "Accenture, Health Provider Loyalty report",
+          "date": "undated (background)"
+        },
+        {
+          "topic": "patient_experience_marketing",
+          "practice": "NPS vs. satisfaction: satisfaction and loyalty are distinct constructs; Ascension Health adopted NPS in 2006 as its core patient-experience metric after satisfaction surveys failed to predict loyalty",
+          "source": "Bain & Company / Healthcare Finance News",
+          "date": "2006 case, cited 2026 (first appearance in this series)"
+        },
+        {
+          "topic": "clinic_network_management",
+          "practice": "Private equity continues building multi-site platforms from fragmented specialty practices in urology, ophthalmology, behavioral health, and aesthetics/med spa",
+          "source": "Dykema industry survey",
+          "date": "2026"
+        },
+        {
+          "topic": "clinic_network_management",
+          "practice": "H1 2026 healthcare M&A market more selective: strategic capability acquisitions replacing broad consolidation; PE activity down; 56 hospital/health-system deals through Q3 2026 already exceed all of 2025",
+          "source": "KPMG / Kaufman Hall (via MarketScale)",
+          "date": "2026-11-27"
+        },
+        {
+          "topic": "clinic_network_management",
+          "practice": "Post-merger integration risk: payer re-enrollment after a tax-ID change is a hard-deadline item that is often underweighted in deal planning; back-office/systems integration determines consolidation success more than the deal itself",
+          "source": "MarketScale / PwC",
+          "date": "2026-11-27 / 2026-10 (PwC background)"
+        },
+        {
+          "topic": "global_benchmarks",
+          "practice": "SE Asia medical-tourism hubs: Thailand holds ~half of APAC medical tourism volume; many private hospitals run dedicated multilingual international-patient departments; Singapore positions on premium price for top clinical standards",
+          "source": "Risk Advisory / ITIJ / Nation Thailand",
+          "date": "2026"
+        },
+        {
+          "topic": "global_benchmarks",
+          "practice": "World Healthcare Week/WHX (rebranded Arab Health), Dubai, 25-29 Jan 2027, adds Pharma, Biotech, Longevity and Wellness as new industry tracks; 4,200+ exhibitors, 90,000+ attendees from 195+ countries claimed by organizers",
+          "source": "World Healthcare Week/WHX organizers",
+          "date": "2026 (event date 2027-01)"
+        },
+        {
+          "topic": "global_benchmarks",
+          "practice": "Solo/small practices (2-10 physicians) make up 99% of US office-based physician practices; large systems can influence them via shared information, resources and protocols - a 'hub + small-practice network' structure is institutionally recognized as viable",
+          "source": "National Academies workshop summary",
+          "date": "background, exact date unconfirmed"
+        },
+        {
+          "topic": "operational_management",
+          "practice": "Greedy ASC block-reallocation algorithm (simulation) raised aggregate ASC OR-block utilization from 50.2% to 73.1%; prospective pilot underway",
+          "source": "IEOM Society Proceedings, Milwaukee 2026 (U. Alabama at Birmingham)",
+          "date": "2026-06 (background, first appearance in this series)"
+        },
+        {
+          "topic": "operational_management",
+          "practice": "Sutter Health shifted ASC scheduling from center-by-center autonomy to a division-wide program (early block release, regular utilization review); as ASC count scales (36 ASCs, targeting near-doubling by 2030), scheduling/anesthesia-coverage discipline becomes the binding constraint before physical space does",
+          "source": "Becker's ASC Review",
+          "date": "2026 (exact date unconfirmed, first appearance in this series)"
+        },
+        {
+          "topic": "quality_accreditation",
+          "practice": "Kazakhstan approved a national healthcare quality management plan 2026-2030 targeting >60% of medical organizations (incl. private) nationally accredited in 2026; standards set by the Accreditation Center under RCRZ, approved by MOH",
+          "source": "primeminister.kz / inbusiness.kz",
+          "date": "2026 (publication date unconfirmed, directly relevant to client home market - first appearance in this series)"
+        },
+        {
+          "topic": "quality_accreditation",
+          "practice": "Russia: accreditation became the sole legal basis for physician practice from 2026-01-01 (certificates no longer valid); MOH Order No. 34n (2026-01-20) granted a grace period through end-2026 for certificates that expired in 2025",
+          "source": "Synergy (regulatory explainer)",
+          "date": "2026-01 (background, first appearance in this series)"
+        },
+        {
+          "topic": "financial_business_models",
+          "practice": "84% of US medical groups report higher operating costs in 2026 (avg ~11% increase); shift from reactive revenue recovery to proactive, AI-enabled revenue cycle management",
+          "source": "Avasant research brief",
+          "date": "2026-11 (in-window)"
+        },
+        {
+          "topic": "hr_staff_management",
+          "practice": "Physician eNPS collapsed from 33 (2024) to 6 (2026); respect/decision-involvement, not burnout per se, is the top driver; 88-point eNPS gap for physicians involved in decisions; ~25% considering switching employers",
+          "source": "Bain & Company, \"US Front Line of Healthcare 2026\"",
+          "date": "2026-11-16 (in-window)"
+        },
+        {
+          "topic": "patient_experience_marketing",
+          "practice": "Operational friction (scheduling/access/handoffs) drops recommendation scores by up to 37 points; high-staff-trust units are 2.4x more likely to earn top ratings; experience scores recovered to pre-pandemic levels but consistency/reliability has not",
+          "source": "Qualtrics XM Institute, \"State of Patient Experience 2026\" (vendor sample, 43.1M encounters, not nationally representative)",
+          "date": "2026-11 (in-window)"
+        },
+        {
+          "topic": "clinic_network_management",
+          "practice": "Aster DM Healthcare (UAE/India) merged with Quality Care India to form \"Aster DM Quality Care\": four differently-branded hospital chains (Aster DM, CARE Hospitals, KIMSHEALTH, Evercare Bangladesh) continue operating under distinct identities for distinct patient segments while the parent consolidates procurement/operational efficiency - closest structural analogue found to date to a management company running a portfolio of differently-branded, differently-specialized clinics",
+          "source": "ICRA rating rationale / Gulf News / Khaleej Times / Zawya / BSE filings",
+          "date": "2026-07 (background, first appearance in this series)"
+        },
+        {
+          "topic": "clinic_network_management",
+          "practice": "Fresh in-window Gulf-capital hospital M&A: KKR acquired Medicover Hospitals India for $1.2B (24 hospitals, closed 2026-11-25); PureHealth (UAE) closed 60% acquisition of Hellenic Healthcare Group (Greece/Cyprus) for ~EUR800M/$933M",
+          "source": "deal trade press / Yahoo Finance / Abu Dhabi Media Office",
+          "date": "2026-11 (in-window)"
+        },
+        {
+          "topic": "clinic_network_management",
+          "practice": "Cautionary counter-example: Healthscope (Australia) broken up by receivers into 4 operators (Calvary, Healthe Care/PEP, Acurio Health, KnG Group) covering 25 hospitals, ~14,000 jobs, ~500,000 patients - a portfolio assembled without timely operational integration can be forcibly dismantled",
+          "source": "McGrathNicol receivers via aggregated trade press",
+          "date": "2026-11 (in-window, deal target close ~2026-11-30)"
+        }
       ],
       "known_gaps": [
         "Operational management and quality/accreditation topics remained thin in-window again this cycle; relied on background material clearly flagged (symplr, UnityAI, Joint Commission overhaul, SE Asia accreditation trend)",
         "Several key publisher domains (beckershospitalreview.com, healthcareittoday.com, marketscale.com) were blocked by this session's network policy for direct WebFetch; facts sourced via WebSearch snippet aggregation rather than direct page verification - recommend manual spot-checks before external use",
         "No fresh (within-window) Deloitte or Health Affairs material found this cycle despite targeted searches",
         "Aravind Eye Care System clinic-spotlight PJM details (free transport, non-clinical escort) are sourced from 2010-2019 material; no 2024-25 source confirming current practice was found - flagged explicitly in the report",
-        "The small-private-clinic-scale analogue to multi-profile back-office standardization (the gap tracked across prior cycles) remains open; this cycle's closest analogues (PE specialty roll-ups, Parkview/Ovation-style shared services) are still larger-scale than the UK's own portfolio"
+        "The small-private-clinic-scale analogue to multi-profile back-office standardization (the gap tracked across prior cycles) remains open; this cycle's closest analogues (PE specialty roll-ups, Parkview/Ovation-style shared services) are still larger-scale than the UK's own portfolio",
+        "Initial draft of this report (produced by a sub-agent during research) was enhanced in a follow-up editorial pass with additional findings from parallel research streams not originally incorporated into that draft (Kazakhstan national accreditation plan, Aster DM Quality Care multi-brand holding analogue, Bain eNPS data, Qualtrics patient-experience data, ASC scheduling benchmarks, fresh Gulf-capital M&A, Healthscope breakup) - operational_management and quality_accreditation are no longer flagged thin as a result."
       ]
     }
   ]
